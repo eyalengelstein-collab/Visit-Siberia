@@ -1,0 +1,93 @@
+.top-section {
+    background-image: url("images/siberia.webp");
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 8px black;
+    height: clamp(400px, 30vh, 600px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 20px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+#hero-title {
+    font-size: 48px;
+    margin-bottom: 40px;
+    margin-top: 100px;
+    background-color:  rgb(19, 107, 137);
+}
+
+#explore {
+    font-size: 24px;
+    margin-top: 0;
+    background-color: rgb(4, 51, 67);
+}
+
+.middle-section {
+    padding: 40px 20px;
+    background-color: #94cea8;
+    text-align: center;
+    height: clamp(400px, 30vh, 600px);
+}
+
+.creatures {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.animal-img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 10px 0;
+}
+
+.creature {
+    margin: 50px 0;
+    text-align: center;
+    max-width: 200px;
+}
+
+.bottom-section {
+    padding: 40px 20px;
+    text-align: center;
+    color: black;
+    display: flex;
+    justify-content: center; /* center the Guide container horizontally */
+}
+.guide {
+    display: flex;            /* place image and text side by side */
+    align-items: flex-start;      /* vertically center image and text */
+    width: 100%;              /* adjust as needed */
+    max-width: 500px;          /* limit total width */
+    background-color: rgb(165, 127, 202);
+    border-bottom: black 8px solid;
+    border-radius: 10px;
+    transform: rotate(1deg); /* rotate 10 degrees clockwise */
+    margin-top: 30px;
+}
+
+#invisigal {
+    width: 250px;             /* fixed image width */
+    height: 250px;            /* fixed image height */
+    object-fit: cover;        /* maintain aspect ratio, cover container */
+    border-radius: 50px;     /* optional: rounded corners */
+    padding: 20px;
+}
+
+.guide-text {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: start;
+    flex: 1;                   /* take remaining space */
+    min-width: 0;              /* ensures text can shrink properly */
+}
